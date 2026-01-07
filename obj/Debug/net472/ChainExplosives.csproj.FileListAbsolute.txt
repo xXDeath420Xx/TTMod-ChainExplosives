@@ -7,3 +7,4 @@ C:\Users\crawf\TechtonicaMods\NewMods\ChainExplosives\obj\Debug\net472\ChainExpl
 C:\Users\crawf\TechtonicaMods\NewMods\ChainExplosives\obj\Debug\net472\ChainExplosives.csproj.CoreCompileInputs.cache
 C:\Users\crawf\TechtonicaMods\NewMods\ChainExplosives\obj\Debug\net472\ChainExplosives.dll
 C:\Users\crawf\TechtonicaMods\NewMods\ChainExplosives\obj\Debug\net472\ChainExplosives.pdb
+C:\Users\crawf\TechtonicaMods\NewMods\ChainExplosives\obj\Debug\net472\ChainExplosives.sourcelink.json

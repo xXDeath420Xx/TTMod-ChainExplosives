@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChainExplosives")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8264c199c1b07c1cd3e14dfc6593a9ccf63a281")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChainExplosives")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChainExplosives")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
