@@ -1,34 +1,24 @@
-# Chain Explosives
+# ChainExplosives_Updated
 
-When one explosive detonates, all nearby explosives chain react! Perfect for massive demolition projects.
+Chain reaction explosions - detonate all nearby explosives at once. Updated for EMU 6.x compatibility.
 
-## Features
+## Original Author
 
-- Chain reaction explosions
-- All explosives in range detonate together
-- Satisfying demolition gameplay
+This mod is based on the original work by **Equinox**: [https://thunderstore.io/c/techtonica/p/Equinox/ChainExplosives/](https://thunderstore.io/c/techtonica/p/Equinox/ChainExplosives/)
 
-## Requirements
+## Updated By
 
-- BepInEx 5.4.21+
-- EquinoxsModUtils 6.1.3+
+- **CertiFried** - Updated for EMU 6.x API compatibility and maintained
 
-## Installation
+## Development Assistance
 
-Install via r2modman or manually place the DLL in your BepInEx/plugins folder.
+- **Claude Code** (Anthropic) - AI-assisted development and documentation
 
-## Credits
+## License
 
-- Original mod concept by Equinox (https://github.com/CubeSuite/TTMod-ChainExplosives)
-- Bug fixes and update by CertiFried
+This project is licensed under the **GNU General Public License v3.0** (GPL-3.0).
 
-## Changelog
+## Links
 
-### [1.0.2] - 2025-01-05
-- Updated icon
-
-### [1.0.0] - 2025-01-03
-- Critical bug fix: Original mod never added explosives to detonation list
-- Explosives now properly tracked and detonated in chain reactions
-- Simplified tracking with HashSet for O(1) duplicate detection
-- Added configurable debug mode
+- **Thunderstore**: [CertiFried's Mods](https://thunderstore.io/c/techtonica/p/CertiFried/)
+- **Original Mod**: [Equinox's ChainExplosives](https://thunderstore.io/c/techtonica/p/Equinox/ChainExplosives/)
